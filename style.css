@@ -1,0 +1,23 @@
+input:checked ~ img{
+  opacity: 50%;
+  /* nếu muốn biết mất khỏi giao diện  */
+  /* display: n one; */
+/*  nếu muốn ẩn khỏi giao diện nhưng không tương tác được nên chọn visibility */
+
+/* visibility: hidden  ; */
+
+   
+}
+
+h1{
+  color : blue;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  text-align: center;
+
+}
+
+img{
+  transition: 1.5s; /* nếu có tác động đến thẻ img thì nó dẽ thay đổi trạng thái trong 1,5s*/
+}
